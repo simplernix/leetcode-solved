@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/simplernix/leetcode-solved/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/simplernix/leetcode-solved/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/simplernix/leetcode-solved/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/simplernix/leetcode-solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/simplernix/leetcode-solved/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/simplernix/leetcode-solved/tree/master/0410-split-array-largest-sum) |
 | [0875-koko-eating-bananas](https://github.com/simplernix/leetcode-solved/tree/master/0875-koko-eating-bananas) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/simplernix/leetcode-solved/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/simplernix/leetcode-solved/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/simplernix/leetcode-solved/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/simplernix/leetcode-solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/simplernix/leetcode-solved/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/simplernix/leetcode-solved/tree/master/0410-split-array-largest-sum) |
 | [0875-koko-eating-bananas](https://github.com/simplernix/leetcode-solved/tree/master/0875-koko-eating-bananas) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/simplernix/leetcode-solved/tree/master/0004-median-of-two-sorted-arrays) |
+| [0240-search-a-2d-matrix-ii](https://github.com/simplernix/leetcode-solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/simplernix/leetcode-solved/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/simplernix/leetcode-solved/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/simplernix/leetcode-solved/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/simplernix/leetcode-solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/simplernix/leetcode-solved/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
 |  |
